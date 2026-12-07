@@ -10,6 +10,6 @@ require (
 require (
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/filetype v0.1.1 // indirect
-	webtyp.com/lang v0.1.24 // indirect
+	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.30 // indirect
 )
