@@ -11,5 +11,5 @@ require (
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/filetype v0.1.4 // indirect
 	webtyp.com/lang v0.1.25 // indirect
-	webtyp.com/model v0.2.31 // indirect
+	webtyp.com/model v0.2.32 // indirect
 )
