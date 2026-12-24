@@ -3,8 +3,8 @@ module webtyp.com/color
 go 1.26.8
 
 require (
-	webtyp.com/fmt v1.0.3
-	webtyp.com/input v0.2.20
+	webtyp.com/fmt v1.0.6
+	webtyp.com/input v0.2.23
 )
 
 require (
