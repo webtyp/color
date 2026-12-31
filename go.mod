@@ -8,10 +8,10 @@ require (
 )
 
 require (
-	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/country v0.0.11 // indirect
-	webtyp.com/filetype v0.1.5 // indirect
-	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/lang v0.1.31 // indirect
-	webtyp.com/model v0.3.0 // indirect
+	webtyp.com/context v0.0.26 // indirect
+	webtyp.com/country v0.0.12 // indirect
+	webtyp.com/filetype v0.1.6 // indirect
+	webtyp.com/js v0.1.16 // indirect
+	webtyp.com/lang v0.1.32 // indirect
+	webtyp.com/model v0.3.3 // indirect
 )
